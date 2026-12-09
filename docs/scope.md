@@ -2,12 +2,25 @@
 
 ### Project Purpose
 
-This project's purpose is to design and deploy a functional, multi-page website in support of the Pandeia Space Transportation Company, an early stage startup specializing in delivery of payloads to lunar orbit.
+This project's purpose is to design and deploy a functional, multi-page website in support of the Pandeia Space Transportation Company, an early stage startup specializing in delivery of payloads to lunar orbit. The website will serve as the public face of the organization to attract customers and investors.
 
 ### Description
 
 * Create a project scope with independent review prior to delivery to the customer.
 * Create a multi-page website to showcase capabilities, vehicles, plans for future growth and contact information.
+* Provide project risk analysis and task schedule.
+
+### File Structure
+
+File structure will include the following:
+
+* index.html
+* about.html
+* style.css
+* README.md
+* docs/scope.md
+* docs/plan.md
+* docs/retrospective.md
 
 ### Desired Results
 
@@ -15,6 +28,11 @@ This project's purpose is to design and deploy a functional, multi-page website 
 * Conduct and deliver a risk analysis along with a task schedule.
 * Complete a retrospective analysis of the project experience to document lessons learned.
 * Deliver a multipage website with a well structured and defined user experience, styled in CSS.
+
+Assumptions:
+
+* Continued access to GitHub Pages and development tools.
+* Customer has full ownership of any images and graphics delivered with the website.
 
 ### Exclusions
 
